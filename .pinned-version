@@ -1,0 +1,4 @@
+version: 1.4.2
+tag: 1.4.2
+source: cloudposse/terraform-aws-s3-log-storage
+registry: https://registry.terraform.io/modules/cloudposse/s3-log-storage/aws/1.4.2
